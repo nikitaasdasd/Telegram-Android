@@ -70,7 +70,7 @@ public class GhostMode {
     public static boolean shouldBlock(TLObject request) {
         load();
         boolean[] v = values;
-        if (v[IDX_ONLINE] && request instanceof TLRPC.TL_account_updateStatus) {
+        if (v[IDX_ONLINE] && request instanceof org.telegram.tgnet.tl.TL_account.updateStatus) {
             return true;
         }
         if (v[IDX_READ] && (request instanceof TLRPC.TL_messages_readHistory
